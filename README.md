@@ -43,7 +43,7 @@ Notify/
 
 ## Technology Stack
 
-- **Framework**: .NET MAUI (Multi-platform App UI)
+- **Framework**: .NET MAUI
 - **Language**: C#
 - **UI**: Razor Components
 - **Database**: SQLite (via DatabaseService)
