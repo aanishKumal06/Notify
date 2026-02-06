@@ -1,12 +1,6 @@
 # Notify - Digital Journal Application
 
-A cross-platform journal application built with .NET MAUI, enabling users to document their thoughts, track moods, and maintain a secure personal diary with rich features.
-
-
-## Overview
-
-Notify is a modern journaling application designed to help users maintain a daily diary with mood tracking, tagging, and rich text formatting capabilities. The application supports multiple platforms including Android, iOS, macOS, and Windows, providing a seamless experience across all devices.
-
+A  journal application built with .NET MAUI, enabling users to document their thoughts, track moods, and maintain a secure personal diary with rich features. Notify is a modern journaling application designed to help users maintain a daily diary with mood tracking, tagging, and rich text formatting capabilities.
 
 
 ## Key Features
