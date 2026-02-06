@@ -2,7 +2,6 @@
 
 A cross-platform journal application built with .NET MAUI, enabling users to document their thoughts, track moods, and maintain a secure personal diary with rich features.
 
-![App Icon](Notify/Resources/AppIcon/appicon.svg)
 
 ## Overview
 
